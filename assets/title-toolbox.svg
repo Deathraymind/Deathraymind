@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="54" viewBox="0 0 900 54" role="img" aria-label="toolbox">
+<style>text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',Menlo,Consolas,'DejaVu Sans Mono',monospace}@keyframes sweep{0%{transform:translateX(-200px)}100%{transform:translateX(1100px)}}.sw{animation:sweep 5s ease-in-out infinite}</style>
+<defs><clipPath id="c"><rect width="900" height="54" rx="12"/></clipPath>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<g clip-path="url(#c)">
+<rect width="900" height="54" fill="#282828"/>
+<rect width="6" height="54" fill="#8ec07c"/>
+<text x="28" y="35" font-size="22" font-weight="800" fill="#8ec07c">⚙</text>
+<text x="62" y="35" font-size="21" font-weight="800" fill="#ebdbb2">toolbox</text>
+<text x="876" y="34" text-anchor="end" font-size="13" fill="#665c54">~/toolbox</text>
+<rect class="sw" width="160" height="54" fill="url(#sh)"/>
+</g></svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img" aria-label="Animated diagram of the erebos homelab: one NixOS flake deploys via deploy-rs to a four-node Incus cluster serving self-hosted apps, with ZFS replication and offsite restic backups">
+<defs>
+  <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#665c54" opacity=".45"/></pattern>
+</defs>
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.t{font-size:15px;font-weight:700}
+.s{font-size:11.5px;fill:#a89984}
+.s2{font-size:12.5px;fill:#ebdbb2}
+.g{font-size:13px;font-weight:700}
+.ttl{font-size:18px;font-weight:800;fill:#ebdbb2}
+@keyframes march{to{stroke-dashoffset:-22}}.march{animation:march 1.6s linear infinite}
+</style>
+<rect width="900" height="600" rx="16" fill="#282828"/>
+<rect width="900" height="600" rx="16" fill="url(#dots)"/>
+<text x="30" y="40" class="ttl">erebos<tspan fill="#a89984" style="font-weight:400;font-size:14px">  // live topology</tspan></text>
+<circle cx="862" cy="34" r="5" fill="#fb4934"><animate attributeName="opacity" values="1;.2;1" dur="1.4s" repeatCount="indefinite"/></circle>
+<text x="850" y="39" text-anchor="end" class="s" style="fill:#fb4934;font-weight:700">LIVE</text>
+<path id="f0" d="M240 130 C 275 130, 270 218, 300 218" fill="none" stroke="#83a598" stroke-opacity=".35" stroke-width="2"/>
+<path id="f1" d="M240 210 C 275 210, 270 218, 300 218" fill="none" stroke="#83a598" stroke-opacity=".35" stroke-width="2"/>
+<path id="f2" d="M240 290 C 275 290, 270 218, 300 218" fill="none" stroke="#83a598" stroke-opacity=".35" stroke-width="2"/>
+<path id="d0" d="M404 218 C 430 218, 440 131, 465 131" fill="none" stroke="#fe8019" stroke-opacity=".35" stroke-width="2"/>
+<path id="d1" d="M404 218 C 428 218, 432 176, 465 176 L 640 176 C 655 176, 655 131, 665 131" fill="none" stroke="#fe8019" stroke-opacity=".35" stroke-width="2"/>
+<path id="d2" d="M404 218 C 430 218, 440 221, 465 221" fill="none" stroke="#fe8019" stroke-opacity=".35" stroke-width="2"/>
+<path id="d3" d="M404 218 C 428 218, 432 176, 465 176 L 640 176 C 655 176, 655 221, 665 221" fill="none" stroke="#fe8019" stroke-opacity=".35" stroke-width="2"/>
+<path id="r0" d="M645 120 L 665 120" fill="none" stroke="#8ec07c" stroke-opacity=".35" stroke-width="2"/>
+<path id="r1" d="M665 241 L 645 241" fill="none" stroke="#8ec07c" stroke-opacity=".35" stroke-width="2"/>
+<path id="r2" d="M555 162 L 555 190" fill="none" stroke="#8ec07c" stroke-opacity=".35" stroke-width="2"/>
+<path id="r3" d="M755 190 L 755 162" fill="none" stroke="#8ec07c" stroke-opacity=".35" stroke-width="2"/>
+<path id="s0" d="M655 400 C 655 430, 104.0 420, 104.0 470" fill="none" stroke="#b8bb26" stroke-opacity=".35" stroke-width="2"/>
+<path id="s1" d="M655 400 C 655 430, 244.0 420, 244.0 470" fill="none" stroke="#b8bb26" stroke-opacity=".35" stroke-width="2"/>
+<path id="s2" d="M655 400 C 655 430, 384.0 420, 384.0 470" fill="none" stroke="#b8bb26" stroke-opacity=".35" stroke-width="2"/>
+<path id="s3" d="M655 400 C 655 430, 524.0 420, 524.0 470" fill="none" stroke="#b8bb26" stroke-opacity=".35" stroke-width="2"/>
+<path id="s4" d="M655 400 C 655 430, 664.0 420, 664.0 470" fill="none" stroke="#b8bb26" stroke-opacity=".35" stroke-width="2"/>
+<path id="s5" d="M655 400 C 655 430, 804.0 420, 804.0 470" fill="none" stroke="#b8bb26" stroke-opacity=".35" stroke-width="2"/>
+<path id="o0" d="M845 400 C 880 440, 880 520, 820 535" fill="none" stroke="#fabd2f" stroke-opacity=".35" stroke-width="2"/>
+<rect x="30" y="70" width="230" height="330" rx="14" fill="#83a598" fill-opacity=".05" stroke="#83a598" stroke-width="1.4" stroke-dasharray="6 5" class="march"/><rect x="46" y="59" width="174.0" height="22" rx="6" fill="#282828"/><text x="55" y="75" class="g" fill="#83a598">erebos flake · 26.05</text>
+<g><rect x="50" y="100" width="190" height="60" rx="10" fill="#3c3836" stroke="#83a598" stroke-width="1.6"/><text x="145.0" y="127.0" text-anchor="middle" class="t" fill="#83a598">ErebOS</text><text x="145.0" y="144.0" text-anchor="middle" class="s">niri · noctalia · stylix</text></g>
+<g><rect x="50" y="180" width="190" height="60" rx="10" fill="#3c3836" stroke="#83a598" stroke-width="1.6"/><text x="145.0" y="207.0" text-anchor="middle" class="t" fill="#83a598">elitebook</text><text x="145.0" y="224.0" text-anchor="middle" class="s">laptop · TLP</text></g>
+<g><rect x="50" y="260" width="190" height="60" rx="10" fill="#3c3836" stroke="#d3869b" stroke-width="1.6"/><text x="145.0" y="287.0" text-anchor="middle" class="t" fill="#d3869b">modules/</text><text x="145.0" y="304.0" text-anchor="middle" class="s">shared · sops-nix</text></g>
+<text x="145" y="360" text-anchor="middle" class="s">❄ one flake builds them all</text>
+<g><rect x="300" y="196" width="104" height="44" rx="22" fill="#282828" stroke="#fe8019" stroke-width="1.8"/><text x="352" y="223" text-anchor="middle" class="t" fill="#fe8019">deploy-rs</text></g>
+<rect x="440" y="70" width="430" height="330" rx="14" fill="#b8bb26" fill-opacity=".05" stroke="#b8bb26" stroke-width="1.4" stroke-dasharray="6 5" class="march"/><rect x="456" y="59" width="166.2" height="22" rx="6" fill="#282828"/><text x="465" y="75" class="g" fill="#b8bb26">incus cluster · zfs</text>
+<g><rect x="465" y="100" width="180" height="62" rx="10" fill="#3c3836" stroke="#b8bb26" stroke-width="1.6"/><text x="555.0" y="128.0" text-anchor="middle" class="t" fill="#b8bb26">DellT420</text><text x="555.0" y="145.0" text-anchor="middle" class="s">Dell PowerEdge</text><circle cx="631" cy="114" r="4" fill="#b8bb26"><animate attributeName="opacity" values="1;.25;1" dur="2s" begin="0.0s" repeatCount="indefinite"/></circle></g>
+<g><rect x="665" y="100" width="180" height="62" rx="10" fill="#3c3836" stroke="#b8bb26" stroke-width="1.6"/><text x="755.0" y="128.0" text-anchor="middle" class="t" fill="#b8bb26">node2</text><text x="755.0" y="145.0" text-anchor="middle" class="s">QEMU host</text><circle cx="831" cy="114" r="4" fill="#b8bb26"><animate attributeName="opacity" values="1;.25;1" dur="2s" begin="0.5s" repeatCount="indefinite"/></circle></g>
+<g><rect x="465" y="190" width="180" height="62" rx="10" fill="#3c3836" stroke="#b8bb26" stroke-width="1.6"/><text x="555.0" y="218.0" text-anchor="middle" class="t" fill="#b8bb26">cm220-1</text><text x="555.0" y="235.0" text-anchor="middle" class="s">Cisco UCS C220</text><circle cx="631" cy="204" r="4" fill="#b8bb26"><animate attributeName="opacity" values="1;.25;1" dur="2s" begin="1.0s" repeatCount="indefinite"/></circle></g>
+<g><rect x="665" y="190" width="180" height="62" rx="10" fill="#3c3836" stroke="#b8bb26" stroke-width="1.6"/><text x="755.0" y="218.0" text-anchor="middle" class="t" fill="#b8bb26">cm220-2</text><text x="755.0" y="235.0" text-anchor="middle" class="s">Cisco UCS C220</text><circle cx="831" cy="204" r="4" fill="#b8bb26"><animate attributeName="opacity" values="1;.25;1" dur="2s" begin="1.5s" repeatCount="indefinite"/></circle></g>
+<rect x="465" y="285" width="380" height="34" rx="8" fill="#282828" stroke="#8ec07c" stroke-opacity=".6"/><text x="655" y="307" text-anchor="middle" class="s" fill="#8ec07c" style="fill:#8ec07c">⟷ 10GbE interconnect · raidz2 tank · NVMe vmpool</text>
+<text x="655" y="360" text-anchor="middle" class="s">sanoid/syncoid replication between nodes</text>
+<rect x="40" y="470" width="128" height="38" rx="19" fill="#3c3836" stroke="#8ec07c" stroke-width="1.3"/><text x="104.0" y="494" text-anchor="middle" class="s2">Nextcloud</text>
+<rect x="180" y="470" width="128" height="38" rx="19" fill="#3c3836" stroke="#8ec07c" stroke-width="1.3"/><text x="244.0" y="494" text-anchor="middle" class="s2">Vaultwarden</text>
+<rect x="320" y="470" width="128" height="38" rx="19" fill="#3c3836" stroke="#8ec07c" stroke-width="1.3"/><text x="384.0" y="494" text-anchor="middle" class="s2">Home Assistant</text>
+<rect x="460" y="470" width="128" height="38" rx="19" fill="#3c3836" stroke="#8ec07c" stroke-width="1.3"/><text x="524.0" y="494" text-anchor="middle" class="s2">Teleport</text>
+<rect x="600" y="470" width="128" height="38" rx="19" fill="#3c3836" stroke="#8ec07c" stroke-width="1.3"/><text x="664.0" y="494" text-anchor="middle" class="s2">Grafana</text>
+<rect x="740" y="470" width="128" height="38" rx="19" fill="#3c3836" stroke="#8ec07c" stroke-width="1.3"/><text x="804.0" y="494" text-anchor="middle" class="s2">Pelican</text>
+<text x="40" y="562" class="g" fill="#a89984">⇡ served to ~10 users · Japan + Europe</text>
+<g><rect x="660" y="535" width="210" height="44" rx="10" fill="#3c3836" stroke="#fabd2f" stroke-width="1.5" stroke-dasharray="4 3"/><text x="765" y="562" text-anchor="middle" class="t" fill="#fabd2f">☁ R2 offsite · restic</text></g>
+<circle r="4" fill="#83a598" filter="url(#glow)"><animateMotion dur="2.4s" begin="0.00s" repeatCount="indefinite" rotate="auto"><mpath href="#f0"/></animateMotion></circle>
+<circle r="4" fill="#83a598" filter="url(#glow)"><animateMotion dur="2.4s" begin="0.35s" repeatCount="indefinite" rotate="auto"><mpath href="#f1"/></animateMotion></circle>
+<circle r="4" fill="#83a598" filter="url(#glow)"><animateMotion dur="2.4s" begin="0.70s" repeatCount="indefinite" rotate="auto"><mpath href="#f2"/></animateMotion></circle>
+<circle r="4" fill="#fe8019" filter="url(#glow)"><animateMotion dur="2.8s" begin="0.00s" repeatCount="indefinite" rotate="auto"><mpath href="#d0"/></animateMotion></circle>
+<circle r="4" fill="#fe8019" filter="url(#glow)"><animateMotion dur="2.8s" begin="1.40s" repeatCount="indefinite" rotate="auto"><mpath href="#d0"/></animateMotion></circle>
+<circle r="4" fill="#fe8019" filter="url(#glow)"><animateMotion dur="2.8s" begin="0.40s" repeatCount="indefinite" rotate="auto"><mpath href="#d1"/></animateMotion></circle>
+<circle r="4" fill="#fe8019" filter="url(#glow)"><animateMotion dur="2.8s" begin="1.80s" repeatCount="indefinite" rotate="auto"><mpath href="#d1"/></animateMotion></circle>
+<circle r="4" fill="#fe8019" filter="url(#glow)"><animateMotion dur="2.8s" begin="0.80s" repeatCount="indefinite" rotate="auto"><mpath href="#d2"/></animateMotion></circle>
+<circle r="4" fill="#fe8019" filter="url(#glow)"><animateMotion dur="2.8s" begin="2.20s" repeatCount="indefinite" rotate="auto"><mpath href="#d2"/></animateMotion></circle>
+<circle r="4" fill="#fe8019" filter="url(#glow)"><animateMotion dur="2.8s" begin="1.20s" repeatCount="indefinite" rotate="auto"><mpath href="#d3"/></animateMotion></circle>
+<circle r="4" fill="#fe8019" filter="url(#glow)"><animateMotion dur="2.8s" begin="2.60s" repeatCount="indefinite" rotate="auto"><mpath href="#d3"/></animateMotion></circle>
+<circle r="4" fill="#8ec07c" filter="url(#glow)"><animateMotion dur="1.0s" begin="0.00s" repeatCount="indefinite" rotate="auto"><mpath href="#r0"/></animateMotion></circle>
+<circle r="4" fill="#8ec07c" filter="url(#glow)"><animateMotion dur="1.0s" begin="0.50s" repeatCount="indefinite" rotate="auto"><mpath href="#r1"/></animateMotion></circle>
+<circle r="4" fill="#8ec07c" filter="url(#glow)"><animateMotion dur="1.0s" begin="0.20s" repeatCount="indefinite" rotate="auto"><mpath href="#r2"/></animateMotion></circle>
+<circle r="4" fill="#8ec07c" filter="url(#glow)"><animateMotion dur="1.0s" begin="0.70s" repeatCount="indefinite" rotate="auto"><mpath href="#r3"/></animateMotion></circle>
+<circle r="3.2" fill="#b8bb26" filter="url(#glow)"><animateMotion dur="3.0s" begin="0.00s" repeatCount="indefinite" rotate="auto"><mpath href="#s0"/></animateMotion></circle>
+<circle r="3.2" fill="#b8bb26" filter="url(#glow)"><animateMotion dur="3.0s" begin="0.45s" repeatCount="indefinite" rotate="auto"><mpath href="#s1"/></animateMotion></circle>
+<circle r="3.2" fill="#b8bb26" filter="url(#glow)"><animateMotion dur="3.0s" begin="0.90s" repeatCount="indefinite" rotate="auto"><mpath href="#s2"/></animateMotion></circle>
+<circle r="3.2" fill="#b8bb26" filter="url(#glow)"><animateMotion dur="3.0s" begin="1.35s" repeatCount="indefinite" rotate="auto"><mpath href="#s3"/></animateMotion></circle>
+<circle r="3.2" fill="#b8bb26" filter="url(#glow)"><animateMotion dur="3.0s" begin="1.80s" repeatCount="indefinite" rotate="auto"><mpath href="#s4"/></animateMotion></circle>
+<circle r="3.2" fill="#b8bb26" filter="url(#glow)"><animateMotion dur="3.0s" begin="2.25s" repeatCount="indefinite" rotate="auto"><mpath href="#s5"/></animateMotion></circle>
+<circle r="3.5" fill="#fabd2f" filter="url(#glow)"><animateMotion dur="3.6s" begin="0.00s" repeatCount="indefinite" rotate="auto"><mpath href="#o0"/></animateMotion></circle>
+<circle r="3.5" fill="#fabd2f" filter="url(#glow)"><animateMotion dur="3.6s" begin="1.80s" repeatCount="indefinite" rotate="auto"><mpath href="#o0"/></animateMotion></circle>
+</svg>
