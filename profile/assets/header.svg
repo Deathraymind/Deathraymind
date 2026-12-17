@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="285" viewBox="0 0 900 285" role="img" aria-label="Terminal: Bowyn Rosch, linux systems and security, deploying the erebos NixOS flake">
+<defs>
+  <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#fe8019"/><stop offset=".5" stop-color="#fabd2f"/><stop offset="1" stop-color="#8ec07c"/></linearGradient>
+  <clipPath id="body"><rect x="6" y="40" width="888" height="239"/></clipPath>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#ffffff" opacity=".018"/></pattern>
+</defs>
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',Menlo,Consolas,'DejaVu Sans Mono',monospace;font-size:15px;white-space:pre}
+@keyframes l0p{0%,2.50%{opacity:0}2.51%,97.0%{opacity:1}100%{opacity:0}}
+@keyframes l0c{0%,2.50%{transform:translateX(0)}6.25%,100%{transform:translateX(54.0px)}}
+.l0{animation:l0p 16.0s linear infinite}
+.c0{animation:l0c 16.0s steps(6) infinite}
+@keyframes l1p{0%,8.12%{opacity:0}9.12%,97.0%{opacity:1}100%{opacity:0}}
+.l1{animation:l1p 16.0s linear infinite}
+@keyframes l2p{0%,13.75%{opacity:0}13.76%,97.0%{opacity:1}100%{opacity:0}}
+@keyframes l2c{0%,13.75%{transform:translateX(0)}23.75%,100%{transform:translateX(504.0px)}}
+.l2{animation:l2p 16.0s linear infinite}
+.c2{animation:l2c 16.0s steps(56) infinite}
+@keyframes l3p{0%,25.62%{opacity:0}26.62%,97.0%{opacity:1}100%{opacity:0}}
+.l3{animation:l3p 16.0s linear infinite}
+@keyframes l4p{0%,31.25%{opacity:0}31.26%,97.0%{opacity:1}100%{opacity:0}}
+@keyframes l4c{0%,31.25%{transform:translateX(0)}36.88%,100%{transform:translateX(144.0px)}}
+.l4{animation:l4p 16.0s linear infinite}
+.c4{animation:l4c 16.0s steps(16) infinite}
+@keyframes l5p{0%,39.38%{opacity:0}40.38%,97.0%{opacity:1}100%{opacity:0}}
+.l5{animation:l5p 16.0s linear infinite}
+@keyframes l6p{0%,46.25%{opacity:0}47.25%,97.0%{opacity:1}100%{opacity:0}}
+.l6{animation:l6p 16.0s linear infinite}
+@keyframes lend{0%,51.88%{opacity:0}51.89%,97%{opacity:1}100%{opacity:0}}
+.lend{animation:lend 16s linear infinite}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}.cur{animation:blink 1s steps(1) infinite}
+@keyframes glow{0%,100%{stroke-opacity:.55}50%{stroke-opacity:1}}.frame{animation:glow 4s ease-in-out infinite}
+</style>
+<rect x="3" y="3" width="894" height="279" rx="14" fill="#282828"/>
+<rect class="frame" x="3" y="3" width="894" height="279" rx="14" fill="none" stroke="url(#edge)" stroke-width="2.5"/>
+<path d="M3 17a14 14 0 0 1 14-14h866a14 14 0 0 1 14 14v23H3z" fill="#3c3836"/>
+<circle cx="28" cy="22" r="6.5" fill="#fb4934"/><circle cx="50" cy="22" r="6.5" fill="#fabd2f"/><circle cx="72" cy="22" r="6.5" fill="#b8bb26"/>
+<text x="450.0" y="27" text-anchor="middle" fill="#a89984" style="font-size:13px">bowyn@erebos: ~ — zsh</text>
+<g clip-path="url(#body)"><g class="l0"><text x="28" y="78"><tspan fill="#b8bb26">bowyn@erebos</tspan><tspan fill="#ebdbb2">:</tspan><tspan fill="#83a598">~</tspan><tspan fill="#ebdbb2">$ </tspan><tspan fill="#ebdbb2">whoami</tspan></text><rect class="c0" x="172.0" y="63" width="74.0" height="24" fill="#282828"/></g>
+<text class="l1" x="28" y="102"><tspan fill="#fabd2f">Bowyn Rosch</tspan><tspan fill="#a89984">  ·  linux systems &amp; security  ·  okinawa, jp</tspan></text>
+<g class="l2"><text x="28" y="126"><tspan fill="#b8bb26">bowyn@erebos</tspan><tspan fill="#ebdbb2">:</tspan><tspan fill="#83a598">~</tspan><tspan fill="#ebdbb2">$ </tspan><tspan fill="#ebdbb2">nix flake show --json | jq &#x27;.nixosConfigurations | keys&#x27;</tspan></text><rect class="c2" x="172.0" y="111" width="524.0" height="24" fill="#282828"/></g>
+<text class="l3" x="28" y="150"><tspan fill="#8ec07c">[ &quot;ErebOS&quot;, &quot;elitebook&quot;, &quot;DellT420&quot;, &quot;node2&quot;, &quot;cm220-1&quot;, &quot;cm220-2&quot; ]</tspan></text>
+<g class="l4"><text x="28" y="174"><tspan fill="#b8bb26">bowyn@erebos</tspan><tspan fill="#ebdbb2">:</tspan><tspan fill="#83a598">~</tspan><tspan fill="#ebdbb2">$ </tspan><tspan fill="#ebdbb2">deploy .#cluster</tspan></text><rect class="c4" x="172.0" y="159" width="164.0" height="24" fill="#282828"/></g>
+<text class="l5" x="28" y="198"><tspan fill="#a89984">🚀 building 4 hosts · activating · magic rollback armed</tspan></text>
+<text class="l6" x="28" y="222"><tspan fill="#b8bb26">✓ </tspan><tspan fill="#ebdbb2">deployed </tspan><tspan fill="#fabd2f">4/4</tspan><tspan fill="#ebdbb2"> hosts — </tspan><tspan fill="#d3869b">it&#x27;s all just Nix.</tspan></text>
+<g class="lend"><text x="28" y="246"><tspan fill="#b8bb26">bowyn@erebos</tspan><tspan fill="#ebdbb2">:</tspan><tspan fill="#83a598">~</tspan><tspan fill="#ebdbb2">$ </tspan></text><rect class="cur" x="172.0" y="233" width="9.0" height="18" fill="#fe8019"/></g></g>
+<rect x="3" y="40" width="894" height="242" fill="url(#scan)" pointer-events="none"/>
+</svg>
